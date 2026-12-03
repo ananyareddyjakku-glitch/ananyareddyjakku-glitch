@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✨ Hi, I'm Ananya Reddy Jakku
+# Hi, I'm Ananya Reddy Jakku
 
 ### Computer Science Student · AI Enthusiast · Curious Learner
 
@@ -15,11 +15,11 @@
 
 ---
 
-## 💫 A Little More About Me
+##  A Little More About Me
 
-Hello! I'm **Ananya Reddy Jakku**, currently studying **Computer Science and Engineering at KMIT**. I'm an AI enthusiast who is excited by the possibilities of technology—and by how much there is still to discover.
+Hello! I'm **Ananya Reddy Jakku**, currently studying **Computer Science and Engineering at Keshav Memorial Institute of Technology**. I'm a creative learner who is excited by the possibilities of technology—and by how much there is still to discover.
 
-For me, computer science is more than learning a programming language or getting a program to run. It's an opportunity to understand how things work, ask better questions, and turn an idea into something tangible. I want to build a strong foundation in programming while staying curious about the bigger picture: how software can be useful, thoughtful, and meaningful to the people who use it.
+For me, computer science is more than learning a programming language or getting a program to run. It's an opportunity to understand how things work, ask better questions, and turn an idea into something tangible. I want to build a strong foundation in programming while staying curious about the bigger picture.
 
 **Artificial intelligence is an area that especially captures my interest.** The idea of creating systems that can learn from information, recognize patterns, and help solve problems makes me eager to explore further. As I continue my studies, I hope to connect that enthusiasm with a deeper understanding of the concepts behind intelligent technology—not just what it can do, but how and why it works.
 
@@ -27,23 +27,23 @@ Alongside my technical interests, my toolkit includes creative software such as 
 
 I'm still growing, still exploring, and still figuring out where my curiosity will take me. This profile is a space for that journey—a place to share what I build, develop my skills, and connect with people who enjoy learning and creating.
 
-> 🌱 **My mindset:** Stay curious, keep improving, and let every small step become part of something bigger.
+>  
 
 ---
 
-## 🧭 My Direction
+##  My Direction
 
 | Area | What I want to explore |
 | :--- | :--- |
-| 🧠 **Artificial intelligence** | The ideas behind intelligent systems and how they can be applied thoughtfully. |
-| 💻 **Programming foundations** | Clear logic, readable code, and stronger problem-solving habits. |
-| 🌐 **Web fundamentals** | How structure and presentation come together to create digital experiences. |
-| 🎬 **Creative expression** | The intersection of technology, design, and visual storytelling. |
-| 🌱 **Continuous learning** | Building understanding through practice, questions, and experimentation. |
+|  **Artificial intelligence** | The ideas behind intelligent systems and how they can be applied thoughtfully. |
+| **Programming foundations** | Clear logic, readable code, and stronger problem-solving habits. |
+|  **Web fundamentals** | How structure and presentation come together to create digital experiences. |
+|  **Creative expression** | The intersection of technology, design, and visual storytelling. |
+|  **Continuous learning** | Building understanding through practice, questions, and experimentation. |
 
 ---
 
-## 💻 My Technology Toolkit
+##  My Technology Toolkit
 
 ### Languages & Web
 
@@ -63,7 +63,7 @@ I'm still growing, still exploring, and still figuring out where my curiosity wi
 
 ---
 
-## 🚀 What I Hope to Build Toward
+##  What I Hope to Build Toward
 
 - **A stronger foundation:** Develop a deeper understanding of the computer science concepts behind the code.
 - **More hands-on exploration:** Turn learning into small, practical projects and use each one as a chance to improve.
@@ -96,20 +96,20 @@ I'm still growing, still exploring, and still figuring out where my curiosity wi
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm happy to connect with people who share an interest in **computer science, AI, programming, or creative technology**. Whether you'd like to exchange ideas, share a useful learning resource, or simply say hello, you're welcome to reach out.
 
-- 💼 **LinkedIn:** [Ananya Reddy Jakku](https://linkedin.com/in/ananya-reddy-jakku-218266415)
-- 📸 **Instagram:** [@ananyareddy.25](https://instagram.com/ananyareddy.25)
-- 📬 **Email:** [ananyareddyjakku@gmail.com](mailto:ananyareddyjakku@gmail.com)
-- 🐙 **GitHub:** [@ananyareddyjakku-glitch](https://github.com/ananyareddyjakku-glitch)
+-  **LinkedIn:** [Ananya Reddy Jakku](https://linkedin.com/in/ananya-reddy-jakku-218266415)
+- **Instagram:** [@ananyareddy.25](https://instagram.com/ananyareddy.25)
+-  **Email:** [ananyareddyjakku@gmail.com](mailto:ananyareddyjakku@gmail.com)
+-  **GitHub:** [@ananyareddyjakku-glitch](https://github.com/ananyareddyjakku-glitch)
 
 ---
 
 <div align="center">
 
-### ✨ Curious mind. Creative spirit. A journey in progress.
+###  Curious mind. Creative spirit. A journey in progress.
 
 **Thanks for stopping by—there's always something new to learn.**
 
